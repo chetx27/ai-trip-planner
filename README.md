@@ -229,8 +229,6 @@ REACT_APP_ENABLE_ANALYTICS=false
 
 **Security Note**: Never commit your `.env` file to version control. The `.gitignore` file is configured to exclude it.
 
----
-
 ## Usage Guide
 
 ### Planning Your First Trip
@@ -306,8 +304,6 @@ Generated Output:
 - Professional meeting spaces
 - Evening networking venues
 ```
-
----
 
 ## Architecture
 
