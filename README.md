@@ -803,8 +803,6 @@ git push origin feature/your-feature-name
 **Feature Requests**  
 Have an idea? [Submit a feature request](https://github.com/chetx27/ai-trip-planner/issues/new?template=feature_request.md)
 
----
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -815,8 +813,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Distribution allowed
 - Private use allowed
 - Liability and warranty disclaimers apply
-
----
 
 ## Contact
 
@@ -830,8 +826,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Request Feature](https://github.com/chetx27/ai-trip-planner/issues/new?template=feature_request.md)
 - [Discussions](https://github.com/chetx27/ai-trip-planner/discussions)
 - [Documentation](./docs)
-
----
 
 ## Acknowledgments
 
@@ -861,8 +855,6 @@ This project was built with the help of amazing open-source tools and platforms:
 - [Netlify](https://www.netlify.com/) - Web hosting platform
 - [GitHub Pages](https://pages.github.com/) - Static site hosting
 
----
-
 ## Support
 
 ### Getting Help
@@ -891,7 +883,7 @@ Have an idea? [Submit a feature request](https://github.com/chetx27/ai-trip-plan
 - Use case and benefits
 - Proposed implementation (if applicable)
 
-### Show Your Support
+## Show Your Support
 
 If this project helped you, please consider:
 
@@ -907,7 +899,6 @@ Submit pull requests to improve the project
 **Sponsor**  
 Support ongoing development (coming soon)
 
----
 
 [![GitHub Stars](https://img.shields.io/github/stars/chetx27/ai-trip-planner?style=social)](https://github.com/chetx27/ai-trip-planner)
 [![GitHub Forks](https://img.shields.io/github/forks/chetx27/ai-trip-planner?style=social)](https://github.com/chetx27/ai-trip-planner)
@@ -915,8 +906,6 @@ Support ongoing development (coming soon)
 [Back to Top](#ai-trip-planner)
 
 </div>
-
----
 
 ## Full-Stack Local Development
 
