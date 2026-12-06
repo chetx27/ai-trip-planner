@@ -483,8 +483,6 @@ try {
 }
 ```
 
----
-
 ## Deployment
 
 ### Vercel Deployment (Recommended)
@@ -592,8 +590,6 @@ docker build -t ai-trip-planner .
 docker run -p 80:80 ai-trip-planner
 ```
 
----
-
 ## Testing
 
 ### Test Structure
@@ -697,8 +693,6 @@ jobs:
         uses: codecov/codecov-action@v3
 ```
 
----
-
 ## Contributing
 
 We welcome contributions from the community! Whether you're fixing bugs, improving documentation, or proposing new features, your input is valuable.
@@ -797,8 +791,6 @@ git push origin feature/your-feature-name
 - Provide constructive feedback
 - Help others learn and grow
 - Follow the [Code of Conduct](CODE_OF_CONDUCT.md)
-
----
 
 **Feature Requests**  
 Have an idea? [Submit a feature request](https://github.com/chetx27/ai-trip-planner/issues/new?template=feature_request.md)
