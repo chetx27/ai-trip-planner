@@ -16,8 +16,6 @@ Leverage the power of artificial intelligence to create personalized travel itin
 
 </div>
 
----
-
 ## Table of Contents
 
 - [Overview](#overview)
@@ -37,8 +35,6 @@ Leverage the power of artificial intelligence to create personalized travel itin
 - [License](#license)
 - [Contact](#contact)
 - [Acknowledgments](#acknowledgments)
-
----
 
 ## Overview
 
@@ -69,8 +65,6 @@ Choose from multiple travel modes, transportation options, and accommodation typ
 
 **Performance Optimized**  
 Built with modern React practices, code splitting, and efficient rendering techniques to ensure fast load times and responsive interactions.
-
----
 
 ## Key Features
 
@@ -113,8 +107,6 @@ Follows WCAG 2.1 guidelines to ensure the application is usable by people with d
 **Comprehensive Testing**  
 Robust test coverage using Jest and React Testing Library ensures reliability and maintainability.
 
----
-
 ## Technology Stack
 
 ### Frontend Framework
@@ -149,8 +141,6 @@ Robust test coverage using Jest and React Testing Library ensures reliability an
 - **Vercel**: Serverless deployment with automatic optimizations
 - **Netlify**: Continuous deployment with edge functions
 - **GitHub Pages**: Static site hosting with custom domains
-
----
 
 ## Getting Started
 
