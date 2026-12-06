@@ -397,8 +397,6 @@ React Context API for global state management, with local state for component-sp
 **Code Splitting**  
 React.lazy and Suspense for route-based code splitting, reducing initial bundle size and improving load performance.
 
----
-
 ## API Integration
 
 ### Google Gemini API
